@@ -1,0 +1,9 @@
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\bin\Debug\Chatbot.exe.config
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\bin\Debug\Chatbot.exe
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\bin\Debug\Chatbot.pdb
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\obj\Debug\Chatbot.csproj.AssemblyReference.cache
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\obj\Debug\Chatbot.csproj.CoreCompileInputs.cache
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\obj\Debug\Chatbot.exe
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\obj\Debug\Chatbot.pdb
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\bin\Debug\Recording\audio-club-amapiano-319840.wav
+C:\Users\KRLAdmin\source\repos\Chatbot\Chatbot\bin\Debug\Recording\Recording.wav
